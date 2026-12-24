@@ -1,14 +1,12 @@
-# C.V.V.J — Collection of Vintage Vehicles Jundiaí
+# C.V.V.J: Collection of Vintage Vehicles Jundiaí
+
+[Português](README.pt-BR.md)
 
 A full-stack system for managing vintage vehicles and their services. Built with FastAPI + SQLAlchemy 2.0 on the backend and vanilla JavaScript on the frontend.
-
----
 
 ## About
 
 C.V.V.J is a system built to organize and manage a collection of vintage vehicles (black plate) from a workshop in Jundiaí, SP. The system allows registering vehicles, uploading photos, tracking active status, and managing services performed on each one.
-
----
 
 ## Features
 
@@ -17,8 +15,6 @@ C.V.V.J is a system built to organize and manage a collection of vintage vehicle
 - Image Upload
 - Active/Inactive Status
 - REST API
-
----
 
 ## Project Structure
 
@@ -50,11 +46,9 @@ cvvj/
 │   ├── servicos.html
 │   └── status.html
 ├── .gitignore
-├── readme.md
+├── README.md
 └── requirements.txt
 ```
-
----
 
 ## Installation
 
@@ -70,7 +64,7 @@ python -m venv venv
 venv\Scripts\activate  # Windows
 
 # Install dependencies
-pip install -r ../requirements.txt python-multipart
+pip install -r ../requirements.txt
 
 # Run the server
 python -m uvicorn main:app --reload
@@ -79,8 +73,6 @@ python -m uvicorn main:app --reload
 Access the API at: **http://localhost:8000**  
 Interactive docs at: **http://localhost:8000/docs**  
 Frontend: open `frontend/index.html` with Live Server on port **5500**
-
----
 
 ## API Endpoints
 
@@ -119,8 +111,6 @@ Frontend: open `frontend/index.html` with Live Server on port **5500**
 | POST | `/vehicle_images/upload/{vehicle_id}` | Upload image file |
 | DELETE | `/vehicle_images/delete/{id}` | Delete an image |
 
----
-
 ## Data Models
 
 ### Vehicle
@@ -156,8 +146,6 @@ Frontend: open `frontend/index.html` with Live Server on port **5500**
 | vehicle_id | int | Foreign key → vehicles |
 | image_path | str | Path to image file on disk |
 
----
-
 ## Tech Stack
 
 **Backend**
@@ -173,9 +161,6 @@ Frontend: open `frontend/index.html` with Live Server on port **5500**
 - Vanilla JavaScript (Fetch API)
 - [Tabler Icons](https://tabler.io/icons)
 
----
-
 ## Status
 
-✅ Backend complete  
-✅ Frontend complete
+Backend and frontend are complete.
