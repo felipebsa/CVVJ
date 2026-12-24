@@ -50,7 +50,7 @@ cvvj/
 │   ├── servicos.html
 │   └── status.html
 ├── .gitignore
-├── README.md
+├── readme.md
 └── requirements.txt
 ```
 
@@ -70,7 +70,7 @@ python -m venv venv
 venv\Scripts\activate  # Windows
 
 # Install dependencies
-pip install -r requirements.txt
+pip install -r ../requirements.txt python-multipart
 
 # Run the server
 python -m uvicorn main:app --reload
@@ -115,6 +115,7 @@ Frontend: open `frontend/index.html` with Live Server on port **5500**
 |--------|-------|-------------|
 | GET | `/vehicle_images/id/{id}` | Get image by ID |
 | GET | `/vehicle_images/vehicle/{id}` | List images by vehicle |
+| POST | `/vehicle_images/register` | Link an image path to a vehicle |
 | POST | `/vehicle_images/upload/{vehicle_id}` | Upload image file |
 | DELETE | `/vehicle_images/delete/{id}` | Delete an image |
 
