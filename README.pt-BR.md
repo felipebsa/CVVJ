@@ -8,6 +8,8 @@ Sistema full-stack pra gerenciar veículos antigos e os serviços feitos neles. 
 
 O C.V.V.J é um sistema pra organizar e gerenciar uma coleção de veículos antigos (placa preta) de uma oficina em Jundiaí, SP. Ele permite cadastrar veículos, enviar fotos, acompanhar quais estão ativos e gerenciar os serviços feitos em cada um.
 
+Este projeto foi a base do [Nidaris](https://github.com/felipebsa/Nidaris), meu SaaS para proprietários gerenciarem imóveis de aluguel.
+
 ## Funcionalidades
 
 - Gestão de veículos

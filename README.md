@@ -8,6 +8,8 @@ A full-stack system for managing vintage vehicles and their services. Built with
 
 C.V.V.J is a system built to organize and manage a collection of vintage vehicles (black plate) from a workshop in Jundiaí, SP. The system allows registering vehicles, uploading photos, tracking active status, and managing services performed on each one.
 
+This project was the base for [Nidaris](https://github.com/felipebsa/Nidaris), my SaaS for landlords to manage rental properties.
+
 ## Features
 
 - Vehicle Management
