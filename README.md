@@ -161,6 +161,17 @@ Frontend: open `frontend/index.html` with Live Server on port **5500**
 - Vanilla JavaScript (Fetch API)
 - [Tabler Icons](https://tabler.io/icons)
 
+## Known Limitations
+
+This is a study project, and I left these points as they were:
+
+- There is no login: anyone who can reach the API can create, edit and delete records
+- CORS accepts requests from any origin
+- Image upload does not check the file type or size
+- `/vehicle_images/register` accepts any file path, and deleting that image removes the file from disk
+
+Because of these points, run it only locally and with fake data.
+
 ## Status
 
 Backend and frontend are complete.
